@@ -6,7 +6,7 @@
 	"contact" : "http://forum.vcmi.eu/index.php",
 	"modType" : "Artifacts",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
 		"1.0.8" : [
