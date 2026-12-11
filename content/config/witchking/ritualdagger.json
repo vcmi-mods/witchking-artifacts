@@ -19,22 +19,46 @@
 		"bonuses" : {
 			"specialUpgrade1" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "creature.monk",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "creature.monk",
+						"includeUpgrades" : false
+					}
+				],
 				"addInfo" : "creature.lich"
 			},
 			"specialUpgrade2" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "creature.zealot",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "creature.zealot",
+						"includeUpgrades" : false
+					}
+				],
 				"addInfo" : "creature.lich"
 			},
 			"specialUpgrade3" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "creature.mage",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "creature.mage",
+						"includeUpgrades" : false
+					}
+				],
 				"addInfo" : "creature.lich"
 			},
 			"specialUpgrade4" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "creature.archMage",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "creature.archMage",
+						"includeUpgrades" : false
+					}
+				],
 				"addInfo" : "creature.lich"
 			}
 		}

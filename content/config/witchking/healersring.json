@@ -21,7 +21,7 @@
 				"type" : "SPECIFIC_SPELL_POWER",
 				"subtype" : "core:spell.firstAid",
 				"val" : 50,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"firstAid2" : {
 				"type" : "SPECIFIC_SPELL_POWER",
